@@ -1,0 +1,8 @@
+scikit-learn==1.7.2
+jieba==0.42.1
+pandas==2.3.2
+numpy==2.2.5
+matplotlib==3.10.3
+joblib==1.5.2
+fontTools==4.69.1
+Flask==3.1.3
